@@ -1,0 +1,5 @@
+ModuleID,CourseID,Title,LecturerID
+COMP1101,COMP1,Introduction to Programming,2
+COMP1102,COMP1,Computer Systems,4
+DS2201,DS2,Machine Learning,2
+DS2202,DS2,Data Visualisation,4

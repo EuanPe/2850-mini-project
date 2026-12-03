@@ -19,11 +19,11 @@
 </div>
 
 <nav class="tiles" aria-label="Main menu">
-  <a class="tile" href="#">Timetable</a>
-  <a class="tile" href="#">Edit Timetable</a>
+  <a class="tile" href="#">Timetable</a>>
   <a class="tile" href="#">Appointments</a>
   <a class="tile" href="#">Marking</a>
   <a class="tile" href="#">Course</a>
+  <a class="tile" href="#">Support</a
   <a class="tile" href="#">Profile</a>
   <a class="tile" href="#">Settings</a>
 </nav>

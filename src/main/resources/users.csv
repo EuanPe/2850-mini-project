@@ -1,4 +1,6 @@
 UserID,Firstname,Secondname,DoB,Email,Password,Course,Type
 1,Ben,Smith,2006-03-01,ben@leeds.ac.uk,password1,COMP1,STUDENT
 2,Ping,Lu,1992-05-12,ping@leeds.ac.uk,password2,,STAFF
-3,Justin,Chu,2005-08-20,justin@leeds.ac.uk,password3,DS1,STUDENT
+3,Justin,Chu,2005-08-20,justin@leeds.ac.uk,password3,DS2,STUDENT
+4,Sam,Patel,1985-11-03,sam@leeds.ac.uk,password4,,STAFF
+5,Amy,Jones,2006-01-15,amy@leeds.ac.uk,password5,COMP1,STUDENT

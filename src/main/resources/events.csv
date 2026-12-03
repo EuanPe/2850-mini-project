@@ -1,0 +1,10 @@
+EventID,Type,Title,Date,StartTime,EndTime,RoomID,ModuleID,HostID,CreatedBy,RepeatUntil
+1,LECTURE,Intro to Programming Lecture,2026-11-30,09:00,11:00,1,COMP1101,2,2,2026-12-18
+2,SEMINAR,Intro to Programming Seminar,2026-12-02,13:00,14:00,2,COMP1101,2,2,2026-12-16
+3,LECTURE,Computer Systems Lecture,2026-12-01,10:00,12:00,1,COMP1102,4,4,2026-12-15
+4,DROPIN,Computer Systems Drop-in,2026-12-04,14:00,15:00,3,COMP1102,4,4,2026-12-18
+5,LECTURE,Machine Learning Lecture,2026-12-01,14:00,16:00,1,DS2201,2,2,2026-12-15
+6,SEMINAR,Data Visualisation Seminar,2026-12-03,11:00,12:00,3,DS2202,4,4,2026-12-17
+7,MEETING,Project Supervision,2026-12-04,11:00,11:30,2,,2,2,
+8,PERSONAL,Football Training,2026-12-02,18:00,19:30,5,,,3,
+9,DEADLINE,Programming Coursework Deadline,2026-12-11,16:00,,,COMP1101,2,2,
