@@ -1,0 +1,32 @@
+    {% extends "base.peb" %}
+        {% block title %}Student Home{% endblock %}
+    {% block body %}
+<header class="top-bar">
+  <h1>University of Leeds</h1>
+  <button type="button">Check in</button>
+</header>
+<p>Welcome, {{ name }}</p>
+
+<div class="panels">
+  <article>
+    <h2>Schedule</h2>
+    <p>Upcoming events / deadlines</p>
+  </article>
+  <article>
+    <h2>Notifications</h2>
+    <p>No notifications yet</p>
+  </article>
+</div>
+
+<nav class="tiles" aria-label="Main menu">
+  <a class="tile" href="#">Timetable</a>
+  <a class="tile" href="#">Assignments</a>
+  <a class="tile" href="#">Book A Room</a>
+  <a class="tile" href="#">Course</a>
+  <a class="tile" href="#">Support</a>
+  <a class="tile" href="#">Profile</a>
+  <a class="tile" href="#">Settings</a>
+</nav>
+
+<p><a href="/logout">Log out</a></p>
+{% endblock %}

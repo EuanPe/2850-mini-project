@@ -1,0 +1,39 @@
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.tile {
+    display: block;
+    text-align: center;
+    align-items: center;
+    padding: 1.5rem 0.5rem;
+    font-size: 1.2rem;
+    min-height: 400px;
+    border: 1px solid;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.tile:hover {
+    background-color: darkseagreen;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .panels { grid-template-columns: 1fr; }
+}
